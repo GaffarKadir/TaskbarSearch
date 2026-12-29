@@ -46,3 +46,6 @@ To build from source, you will need the .NET SDK (or Visual Studio) and Inno Set
 
 ## License
 MIT License. See `LICENSE` for more information.
+
+## Credit 
+- [Asif](https://github.com/whyAsif)
