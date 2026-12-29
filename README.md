@@ -48,4 +48,5 @@ To build from source, you will need the .NET SDK (or Visual Studio) and Inno Set
 MIT License. See `LICENSE` for more information.
 
 ## Credit 
+- [CRIMS-QOLs](https://github.com/CRIMS-QOLs)
 - [Asif](https://github.com/whyAsif)
